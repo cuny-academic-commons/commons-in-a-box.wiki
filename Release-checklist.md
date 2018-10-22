@@ -1,0 +1,23 @@
+"Subpackages" are:
+- https://github.com/cuny-academic-commons/cbox-theme
+- https://github.com/cuny-academic-commons/openlab-theme
+- https://github.com/cuny-academic-commons/cbox-openlab-core
+
+1. Bump subpackage versions
+1. Create GitHub tags for subpackages
+1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
+1. (Following steps are in commons-in-a-box branch, eg 1.1.x) Update readme.txt changelog
+1. Update changes in changelog.php in both packages `admin/templates/*/changelog.php`
+1. Generate .pot file and commit to repo
+1. Bump cbox version in readme and loader header
+1. Bump cbox upgrade date string and also inline version definition
+1. Test fresh install
+1. Bump stable tag in readme.txt
+1. Build distro using `cbox-distro`
+1. `svn up` on separate checkout 
+1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git`
+1. `svn cp` to create new tag. Release is live.
+1. Create Git tag; merge branch to master
+1. Close GitHub milestone
+1. Blog post on commonsinabox.org
+1. Crossblog on dev.commons.gc.cuny.edu
