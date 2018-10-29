@@ -8,6 +8,10 @@
    * `openlab-theme` - style.css, package.json, then run `grunt setPHPConstant`
    * `cbox-openlab-core` - cbox-openlab-core.php, package.json, then run `grunt setPHPConstant`
 1. Create GitHub tags for subpackages
+1. Repo cleanup for each package:
+   * Merge dev branch to master branch
+   * Create new bleeding edge branch (major versions) or merge to bleeding edge branch (minor versions)
+   * Close GitHub milestone
 1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
 1. (Following steps are in commons-in-a-box branch, eg 1.1.x) Update readme.txt changelog
 1. Update changes in changelog.php in both packages `admin/templates/*/changelog.php`
