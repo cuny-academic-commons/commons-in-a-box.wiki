@@ -24,8 +24,8 @@
 1. Build distro using `cbox-distro`
 1. `svn up` on separate checkout 
 1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git`
-1. `svn cp` to create new tag. Release is live.
-1. Create Git tag; merge branch to master
-1. Close GitHub milestone
+1. `svn cp` to create new tag, and `svn ci`. Release is live.
+1. Create Git tag; merge branch to master; merge branch to bleeding edge branch (minor releases) or create new bleeding edge branch (major releases)
+1. Close GitHub milestone and create new one(s)
 1. Blog post on commonsinabox.org
 1. Crossblog on dev.commons.gc.cuny.edu
