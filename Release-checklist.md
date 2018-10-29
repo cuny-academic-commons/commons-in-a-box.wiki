@@ -11,8 +11,8 @@
    * Create tag
    * Merge dev branch to master branch
    * Create new bleeding edge branch (major versions) or merge to bleeding edge branch (minor versions)
-   * Close completed GitHub milestone
-   * Create new milestone(s): next minor, and next major (if doesn't yet exist)
+   * (For repos with milestones) Close completed GitHub milestone
+   * (For repos with milestones) Create new milestone(s): next minor, and next major (if doesn't yet exist)
 1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
 1. (Following steps are in commons-in-a-box branch, eg 1.1.x) Update readme.txt changelog
 1. Update changes in changelog.php in both packages `admin/templates/*/changelog.php`
