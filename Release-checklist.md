@@ -19,9 +19,9 @@
 1. Generate .pot file and commit to repo
 1. Bump cbox version in readme and loader header
 1. Bump cbox upgrade date string and also inline version definition
-1. Test fresh install
 1. Bump stable tag in readme.txt
 1. Build distro using `cbox-distro`
+1. Test fresh install with distro package
 1. `svn up` on separate checkout 
 1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git`
 1. `svn cp` to create new tag, and `svn ci`. Release is live.
