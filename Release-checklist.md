@@ -7,8 +7,8 @@
    * `cbox-theme` - style.css
    * `openlab-theme` - style.css, package.json, then run `grunt setPHPConstant`
    * `cbox-openlab-core` - cbox-openlab-core.php, package.json, then run `grunt setPHPConstant`
-1. Create GitHub tags for subpackages
-1. Repo cleanup for each package:
+1. Tag and repo cleanup for each package:
+   * Create tag
    * Merge dev branch to master branch
    * Create new bleeding edge branch (major versions) or merge to bleeding edge branch (minor versions)
    * Close GitHub milestone
