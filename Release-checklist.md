@@ -17,9 +17,9 @@
 1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
 1. (Following steps are in commons-in-a-box branch, eg 1.1.x) Update readme.txt changelog
 1. Update changes in changelog.php in both packages `admin/templates/*/changelog.php`
-1. Generate .pot file and commit to repo
 1. Bump cbox version in readme and loader header
 1. Bump cbox upgrade date string and also inline version definition
+1. Generate .pot file and commit to repo `wp i18n make-pot . languages/cbox.pot --domain=cbox` (this will need to be changed after moving to `commons-in-a-box` domain)
 1. Bump stable tag in readme.txt
 1. Build distro using `cbox-distro`
 1. Test fresh install with distro package
