@@ -11,6 +11,7 @@
    * Create tag
    * Merge dev branch to master branch
    * Create new bleeding edge branch (major versions) or merge to bleeding edge branch (minor versions)
+   * Bump package versions to next alpha
    * (For repos with milestones) Close completed GitHub milestone
    * (For repos with milestones) Create new milestone(s): next minor, and next major (if doesn't yet exist)
 1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
