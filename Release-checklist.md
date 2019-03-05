@@ -30,3 +30,4 @@
 1. Close GitHub milestone and create new one(s)
 1. Blog post on commonsinabox.org
 1. Crossblog on dev.commons.gc.cuny.edu
+1. Update commonsinabox.org, demo.commonsinabox.org, openlabdemo.commonsinabox.org to latest
