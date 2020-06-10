@@ -14,6 +14,7 @@
    * Bump package versions to next alpha
    * (For repos with milestones) Close completed GitHub milestone
    * (For repos with milestones) Create new milestone(s): next minor, and next major (if doesn't yet exist)
+1. Run `cbox-strings` utility.
 1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
 1. (Following steps are in commons-in-a-box branch, eg 1.1.x) Update readme.txt changelog
 1. Update changes in changelog.php in both packages `admin/templates/*/changelog.php`
