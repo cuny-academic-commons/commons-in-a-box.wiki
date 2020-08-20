@@ -14,7 +14,6 @@
    * Bump package versions to next alpha
    * (For repos with milestones) Close completed GitHub milestone
    * (For repos with milestones) Create new milestone(s): next minor, and next major (if doesn't yet exist)
-1. Run `cbox-strings` utility.
 1. In commons-in-a-box package definitions, change URLs endpoints for subpackage downloads
 1. (Following steps are in commons-in-a-box branch, eg 1.1.x) Update readme.txt changelog
 1. Update changes in changelog.php in both packages `admin/templates/*/changelog.php`
@@ -23,6 +22,7 @@
 1. Generate .pot file and commit to repo `wp i18n make-pot . languages/cbox.pot --domain=cbox` (this will need to be changed after moving to `commons-in-a-box` domain)
 1. Bump stable tag in readme.txt
 1. Build distro using `cbox-distro`. I usually do this in a separate `distro` branch (deleting old one if it exists)
+1. Run `cbox-strings` utility.
 1. Test fresh install with distro package
 1. `svn up` on separate checkout 
 1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git`
