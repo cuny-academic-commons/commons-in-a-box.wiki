@@ -22,7 +22,7 @@
 1. Bump stable tag in readme.txt
 1. Build distro using `cbox-distro`. I usually do this in a separate `distro` branch (deleting old one if it exists)
 1. Run `cbox-strings` utility.
-1. Generate .pot file and commit to repo `wp i18n make-pot . languages/cbox.pot --domain=cbox` (this will need to be changed after moving to `commons-in-a-box` domain)
+1. Generate .pot file and commit to repo `wp i18n make-pot . languages/commons-in-a-box.pot --domain=commons-in-a-box`
 1. Test fresh install with distro package
 1. `svn up` on separate checkout 
 1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git`
