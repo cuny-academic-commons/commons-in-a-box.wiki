@@ -25,7 +25,7 @@
 1. Generate .pot file and commit to repo `wp i18n make-pot . languages/commons-in-a-box.pot --domain=commons-in-a-box`
 1. Test fresh install with distro package
 1. `svn up` on separate checkout 
-1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git`
+1. Copy files from Git checkout to svn `trunk`. `rsync --avz /from/ /to/ --exclude=.git --exclude=vendor --exclude=.gitignore --exclude=.travis.yml`
 1. `svn cp` to create new tag, and `svn ci`. Release is live.
 1. Create Git tag; merge branch to master; merge branch to bleeding edge branch (minor releases) or create new bleeding edge branch (major releases)
 1. Close GitHub milestone and create new one(s)
