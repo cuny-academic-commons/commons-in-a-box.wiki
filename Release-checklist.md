@@ -3,6 +3,12 @@
 - https://github.com/cuny-academic-commons/openlab-theme
 - https://github.com/cuny-academic-commons/cbox-openlab-core
 
+1. Perform any necessary releases and version bumps for sister packages:
+   * https://github.com/openlab-at-city-tech/openlab-private-comments
+   * https://github.com/openlab-at-city-tech/wp-grade-comments
+   * https://github.com/openlab-at-city-tech/openlab-badges
+   * https://github.com/openlab-at-city-tech/openlab-portfolio
+   * https://github.com/openlab-at-city-tech/openlab-attributions
 1. Bump subpackage versions
    * `cbox-theme` - style.css
    * `openlab-theme` - style.less, package.json, then run `grunt less && grunt setPHPConstant` THEN bump in `style.css`
