@@ -11,7 +11,7 @@
    * https://github.com/openlab-at-city-tech/openlab-attributions
 1. Bump subpackage versions
    * `cbox-theme` - style.css
-   * `openlab-theme` - style.less, package.json, then run `grunt less && grunt setPHPConstant` THEN bump in `style.css`
+   * `openlab-theme` - style.less, package.json, then run `npm run build && npm run set-version` THEN bump in `style.css`
    * `cbox-openlab-core` - cbox-openlab-core.php, package.json, then run `npm run set-version`
 1. Tag and repo cleanup for each package:
    * Create tag
