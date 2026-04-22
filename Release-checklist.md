@@ -12,7 +12,7 @@
 1. Bump subpackage versions
    * `cbox-theme` - style.css
    * `openlab-theme` - style.less, package.json, then run `grunt less && grunt setPHPConstant` THEN bump in `style.css`
-   * `cbox-openlab-core` - cbox-openlab-core.php, package.json, then run `grunt setPHPConstant`
+   * `cbox-openlab-core` - cbox-openlab-core.php, package.json, then run `npm run set-version`
 1. Tag and repo cleanup for each package:
    * Create tag
    * Merge dev branch to master branch
